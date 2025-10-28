@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ouderavond - Techniek College Rotterdam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="techniek.png" alt="Techniek College Rotterdam" height="60">
+    </div>
+   <nav>
+  <ul>
+    <li><a href="index.html">Ouderavond</a></li>
+    <li><a href="overmij.html">Over mij</a></li>
+ <li><a href="eduarte.html">EduArte</a></li>
+    <li class="submenu-parent">
+      <a href="opleidingen.html">Info Opleidingen ▼</a>
+      <ul class="submenu">
+        <li><a href="bsa.html">BSA</a></li>
+        <li><a href="examenplan.html">Examenplan</a></li>
+      </ul>
+    </li>
+    <li><a href="faq.html">FAQ</a></li>
+  </ul>
+</nav>
+
+  </header>
+
+  <main class="main-content">
+    <section class="vvideo-section">
+      <h2>Ouderavond</h2>
+      <img class="ouderavond" src="ouderavond.png" alt="Ouderavond Bord">
+      <h3>Korte video over ons</h3>
+      <p><a href="https://www.youtube.com/watch?v=NIfdT21Fs_s" target="_blank">Klik hier om de video te bekijken</a></p>
+    </section>
+
+    <section class="form-section">
+      <h2>Formulier Ouderavond</h2>
+      <form>
+        <table>
+          <tr>
+            <td><label>Naam leerling:</label></td>
+            <td><input type="text" name="naam" required></td>
+          </tr>
+          <tr>
+            <td><label>Klas:</label></td>
+            <td><input type="text" name="klas" required></td>
+          </tr>
+          <tr>
+            <td><label>Ouder(s)/Verzorger(s):</label></td>
+            <td><input type="text" name="ouders"></td>
+          </tr>
+          <tr>
+            <td><label>Komt u naar de ouderavond?</label></td>
+            <td>
+              <label><input type="radio" name="aanwezig" value="ja"> Ja</label>
+              <label><input type="radio" name="aanwezig" value="nee"> Nee</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label>Handtekening:</label></td>
+            <td><input type="text" name="handtekening"></td>
+          </tr>
+          <tr>
+            <td><label>Datum:</label></td>
+            <td><input type="date" name="datum"></td>
+          </tr>
+        </table>
+        <br>
+        <button type="submit">Verstuur</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="socials">
+      <a href="#"><img src="twitter.png" alt="Twitter"></a>
+      <a href="#"><img src="instagram.png" alt="Instagram"></a>
+      <a href="#"><img src="facebook.png" alt="Facebook"></a>
+    </div>
+  </footer>
+</body>
+</html>
